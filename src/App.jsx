@@ -22,7 +22,7 @@ function App() {
   
   return (
     <>
-    <Router basename="/S219-CICD">
+    <Router basename="/S219_CICD">
       <Routes>
         <Route path="/" element={<HomePage />}>
           <Route index element={<AboutUs />} />
